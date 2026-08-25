@@ -1,0 +1,34 @@
+.rp-back-to-top {
+  position: fixed;
+  right: 4rem;
+  bottom: 5rem;
+  z-index: 2147483647;
+  display: flex;
+  width: 3rem;
+  height: 3rem;
+  cursor: pointer;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.rp-back-to-top[data-visible='false'] {
+  opacity: 0;
+}
+
+.rp-back-to-top[data-visible='true'] {
+  opacity: 1;
+}
+
+.rp-back-to-top:hover {
+  opacity: 0.5;
+}
+
+.rp-back-to-top svg {
+  width: 3.5rem;
+  height: 3rem;
+}
+
+@media print {
+  .rp-back-to-top {
+    display: none;
+  }
+}

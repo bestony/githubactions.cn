@@ -1,0 +1,4 @@
+/* Rspress renders plain Markdown images as a paragraph containing one image. */
+.rp-doc p > img:only-child {
+  margin-inline: auto;
+}

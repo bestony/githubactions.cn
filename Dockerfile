@@ -8,7 +8,8 @@ COPY package.json package-lock.json ./
 RUN npm ci --ignore-scripts --no-audit --no-fund
 
 COPY . .
-RUN npm run build
+ARG GA_MEASUREMENT_ID
+RUN GA_MEASUREMENT_ID="$GA_MEASUREMENT_ID" npm run build
 
 FROM nginx:1.27-alpine AS runtime
 
