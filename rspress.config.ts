@@ -55,7 +55,7 @@ const plugins = [
   pluginClientRedirects(),
   pluginLlms(),
   pluginSitemap(),
-  readingTime({ defaultLocale: 'en-US' }),
+  readingTime({ defaultLocale: 'zh-CN' }),
   backToTop(),
   pluginFontOpenSans(),
   alignImage(),
@@ -69,14 +69,11 @@ const plugins = [
 
 export default defineConfig({
   root: path.join(__dirname, 'docs'),
-  lang: 'en',
-  title: 'My Site',
+  lang: 'zh',
+  title: 'GitHub Actions',
+  description:
+    'GitHub Actions 中文课程：从入门到实践，系统学习 CI/CD、工作流工程、云部署与自动化交付。',
   siteOrigin: 'https://githubactions.cn',
-  icon: '/rspress-icon.png',
-  logo: {
-    light: '/rspress-light-logo.png',
-    dark: '/rspress-dark-logo.png',
-  },
   builderConfig: {
     resolve: {
       alias: backToTopAliases,
@@ -93,7 +90,7 @@ export default defineConfig({
       {
         icon: 'github',
         mode: 'link',
-        content: 'https://github.com/web-infra-dev/rspress',
+        content: 'https://github.com/bestony/githubactions.cn',
       },
     ],
   },

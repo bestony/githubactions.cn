@@ -1,43 +1,39 @@
 ---
 pageType: home
+title: GitHub Actions
+titleSuffix: '| 从入门到实践'
+description: 面向中文开发者的 GitHub Actions 系统课程，从第一个 workflow 开始，逐步掌握 CI/CD、工作流工程、云部署与真实项目落地。
 
 hero:
-  name: My Site
-  text: A cool website!
-  tagline: This is the tagline
+  name: GitHub Actions
+  text: 从入门到实践
+  tagline: 从第一个 workflow 到端到端交付，建立可靠、可维护、可持续演进的自动化能力。
   actions:
     - theme: brand
-      text: Quick Start
+      text: 开始基础课程
       link: /guide/start/introduction
     - theme: alt
-      text: GitHub
-      link: https://github.com/web-infra-dev/rspress
-  image:
-    src: /rspress-icon.png
-    alt: Logo
+      text: 查看课程大纲
+      link: /guide/start/getting-started
 features:
-  - title: Blazing fast build speed
-    details: The core compilation module is based on the Rust front-end toolchain, providing a more ultimate development experience.
-    icon: 🏃🏻‍♀️
+  - title: 基础篇 · 建立心智模型
+    details: 模块 0–2：理解 CI/CD，掌握 Event → Workflow → Job → Step → Action，以及 YAML、Context、Secrets 和数据流。
+    icon: 🧭
     link: /guide/start/introduction
-  - title: Support for MDX content writing
-    details: MDX is a powerful way to write content, allowing you to use React components in Markdown.
-    icon: 📦
-    link: /guide/use-mdx/components
-  - title: Built-in full-text search
-    details: Automatically generates a full-text search index for you during construction, providing out-of-the-box full-text search capabilities.
-    icon: 🎨
-    link: https://rspress.rs/guide/advanced/custom-search
-  - title: AI-friendly
-    details: Generate llms.txt and Markdown files compliant with the llms.txt specification through SSG-MD, making it easier for large language models to understand and use your documentation.
-    icon: 🤖
-    link: https://rspress.rs/guide/basic/ssg-md
-  - title: Static site generation
-    details: In production, it automatically builds into static HTML files, which can be easily deployed anywhere.
-    icon: 🌈
-    link: https://rspress.rs/guide/basic/ssg
-  - title: Providing multiple custom capabilities
-    details: Through its extension mechanism, you can easily extend theme UI and build process.
-    icon: 🔥
-    link: https://rspress.rs/guide/basic/custom-theme
+  - title: 进阶篇 · 工作流工程
+    details: 模块 3–5：掌握 Runner、Matrix、Cache、Artifacts、Concurrency 与最小权限，并学会编写 Composite、Reusable Workflow 和自定义 Action。
+    icon: 🧩
+    link: /guide/start/getting-started
+  - title: 实战篇 · 常见工作流
+    details: 模块 6–8：跑通 Node.js、Python 与 Docker CI，实践 OIDC 云部署、Kubernetes、Environments 和版本发布治理。
+    icon: 🚀
+  - title: 工程篇 · 开发者体验
+    details: 模块 9–10：用 act 本地验证工作流，系统排错并优化缓存、并行、安全策略和 Self-hosted Runner。
+    icon: 🛠️
+  - title: Capstone · 端到端落地
+    details: 模块 11：把测试、镜像、GitOps、Release、Issue 自动化和通知编排成一条真实项目流水线。
+    icon: 🎓
+  - title: 持续更新 · 专题与生态
+    details: 基础课程之外，持续跟进 GitHub Actions 新能力、Marketplace 安全、Runner 生态和社区实践。
+    icon: 🛰️
 ---

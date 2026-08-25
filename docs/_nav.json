@@ -1,16 +1,11 @@
 [
   {
-    "text": "Guide",
+    "text": "基础课程",
     "link": "/guide/start/introduction",
     "activeMatch": "/guide/"
   },
   {
-    "text": "API",
-    "link": "/api/",
-    "activeMatch": "/api/"
-  },
-  {
-    "text": "Document",
-    "link": "https://rspress.rs/"
+    "text": "GitHub Actions 更新",
+    "link": "https://github.blog/changelog/label/actions/"
   }
 ]
