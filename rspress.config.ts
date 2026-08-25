@@ -11,6 +11,10 @@ export default defineConfig({
     dark: '/rspress-dark-logo.png',
   },
   themeConfig: {
+    footer: {
+      message:
+        '本站（githubactions.cn）为个人技术经验分享博客，非 GitHub 官方网站，与 GitHub Inc. 及微软无任何关联。“GitHub” 及 “GitHub Actions” 商标归 GitHub Inc. 所有。',
+    },
     socialLinks: [
       {
         icon: 'github',
