@@ -5,6 +5,10 @@
     "activeMatch": "/guide/"
   },
   {
+    "text": "GitHub 官方文档",
+    "link": "https://docs.github.com/zh/actions"
+  },
+  {
     "text": "GitHub Actions 更新",
     "link": "https://github.blog/changelog/label/actions/"
   }
